@@ -1,0 +1,14 @@
+name: BedwarsItems
+version: '1.0'
+main: org.sonicar.bedwarsPlugin.BedwarsPlugin
+api-version: '1.21.7'
+
+commands:
+    bwgive:
+      description: Gives player a bedwars related item
+      aliases: [bwitem]
+
+# These are for documentation - Accessible by LuckPerms
+#permissions:
+#  explode.use:
+#    description: Spawns a multi-tnt bomb with [count] tnt within a max velocity of [radius]
